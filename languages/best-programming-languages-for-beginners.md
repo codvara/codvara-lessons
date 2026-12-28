@@ -2,49 +2,49 @@
 
 **sum.py**
 ```python
-total = <span class="n">0
-<span class="k">for
+total = 0
+for
  total += i
-<span class="k">print
+print
 ```
 
 **sum.js**
 ```javascript
-<span class="k">let
-<span class="k">for
+let
+for
  total += i;
 }
-console.<span class="f">log
+console.log
 ```
 
 **sum.c**
 ```c
-<span class="c">#include <stdio.h>
+#include <stdio.h>
 
-<span class="k">int
+int
 
-          <span class="k">int
+          int
 
-          <span class="k">for
+          for
  total += i;
  }
 
-          <span class="k">printf
+          printf
 
-          <span class="k">return
+          return
 }
 ```
 
 **terminal**
 ```bash
-WITH RECURSIVE <span class="f">n
-<span class="k">SELECT
+WITH RECURSIVE n
+SELECT
 ```
 
 **sum.py**
 ```python
-total = <span class="n">0
-<span class="k">for
+total = 0
+for
  total += i
-<span class="k">print
+print
 ```
