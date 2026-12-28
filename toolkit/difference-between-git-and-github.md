@@ -14,14 +14,14 @@ git init
 
 **readme.sh**
 ```bash
-echo <span class="s">"# مشروعي"
+echo "# مشروعي"
 git status --short
 ```
 
 **add.sh**
 ```bash
 git add README.md
-git commit -m <span class="s">"أول حفظ"
+git commit -m "أول حفظ"
 ```
 
 **log.sh**
@@ -31,13 +31,13 @@ git log --oneline
 
 **branch.sh**
 ```bash
-git branch -M <span class="k">main
+git branch -M main
 ```
 
 **remote.sh**
 ```bash
-git remote add origin https:<span class="c">//github.com/USERNAME/myproject.git
-git push -u origin <span class="k">main
+git remote add origin https://github.com/USERNAME/myproject.git
+git push -u origin main
 ```
 
 **feature.sh**
@@ -49,12 +49,12 @@ git branch
 **fetch.sh**
 ```bash
 git fetch origin
-git log HEAD..origin/<span class="k">main
+git log HEAD..origin/main
 ```
 
 **pull.sh**
 ```bash
-git pull origin <span class="k">main
+git pull origin main
 git push
 ```
 
@@ -64,7 +64,7 @@ git push
 نصك المحلي
 =======
 النص القادم من GitHub
->>>>>>> origin/<span class="k">main
+>>>>>>> origin/main
 ```
 
 **current.sh**
@@ -79,25 +79,25 @@ git checkout -b fix-old-bug
 
 **commit.sh**
 ```bash
-git commit -m <span class="s">"أصلح حساب الإجمالي عند قائمة فارغة"
+git commit -m "أصلح حساب الإجمالي عند قائمة فارغة"
 ```
 
 **gitignore.txt**
 ```text
-<span class="c"># اعتماديات تُعاد بناؤها بأمر واحد
+# اعتماديات تُعاد بناؤها بأمر واحد
 node_modules/
 venv/
 __pycache__/
 
-<span class="c"># أسرار لا تُرفع أبدًا
+# أسرار لا تُرفع أبدًا
 .env
 *.key
 
-<span class="c"># مخرجات البناء
+# مخرجات البناء
 dist/
 build/
 
-<span class="c"># ملفات النظام والمحرر
+# ملفات النظام والمحرر
 .DS_Store
 .vscode/
 ```
