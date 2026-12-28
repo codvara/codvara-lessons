@@ -2,125 +2,125 @@
 
 **hello.py**
 ```python
-<span class="k">print
-<span class="k">print
-<span class="k">print
+print
+print
+print
 ```
 
 **total.py**
 ```python
-price = <span class="n">15
-quantity = <span class="n">4
+price = 15
+quantity = 4
 total = price * quantity
-<span class="k">print
+print
 ```
 
 **types.py**
 ```python
-a = <span class="n">42
-b = <span class="n">3.5
+a = 42
+b = 3.5
 c = "text"
-d = <span class="k">True
-<span class="k">print
-<span class="k">print
-<span class="k">print
-<span class="k">print
+d = True
+print
+print
+print
+print
 ```
 
 **grade.py**
 ```python
-score = <span class="n">72
-<span class="k">if
+score = 72
+if
 
-          <span class="k">print
-<span class="k">else
- <span class="k">print
+          print
+else
+ print
 ```
 
 **loop.py**
 ```python
-<span class="k">for
- <span class="k">print
+for
+ print
 ```
 
 **area.py**
 ```python
-<span class="k">def
+def
 
-          <span class="k">return
+          return
 
-<span class="k">print
+print
 ```
 
 **names.py**
 ```python
 names = ["Sara", "Nour", "Ali"]
-<span class="k">for
+for
 
-          <span class="k">print
+          print
 ```
 
 **name.py**
 ```python
 name = "Codvara"
-<span class="k">print
-<span class="k">print
-<span class="k">print
+print
+print
+print
 ```
 
 **input.py**
 ```python
-n = <span class="k">int
-<span class="k">print
+n = int
+print
 ```
 
 **evens.py**
 ```python
-total = <span class="n">0
-<span class="k">for
+total = 0
+for
 
-          <span class="k">if
+          if
  total = total + n
-<span class="k">print
+print
 ```
 
 **words.py**
 ```python
 text = "learn python step by step"
-parts = text.<span class="f">split
-<span class="k">print
-<span class="k">print
+parts = text.split
+print
+print
 ```
 
 **error.py**
 ```python
-age = <span class="k">int
+age = int
 ```
 
 **ex1.py**
 ```python
-<span class="k">print
-<span class="k">print
+print
+print
 ```
 
 **ex2.py**
 ```python
-a = <span class="n">10
-b = <span class="n">20
-c = <span class="n">30
-<span class="k">print
+a = 10
+b = 20
+c = 30
+print
 ```
 
 **ex3.py**
 ```python
-<span class="k">def
- <span class="k">return
+def
+ return
 
-<span class="k">print
+print
 ```
 
 **ex4.py**
 ```python
-text = <span class="s">"python is easy to learn"
-<span class="k">print
+text = "python is easy to learn"
+print
 ```
