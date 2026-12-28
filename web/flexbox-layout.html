@@ -1,0 +1,37 @@
+<!-- تصميم مرن: Flexbox بثلاثة عروض مقيسة — https://codvara.blogspot.com/2026/12/flexbox-layout.html -->
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>بطاقات مرنة</title>
+<style>
+body{font-family:system-ui,sans-serif;margin:0;padding:24px;background:#f8fafc}
+.frame{width:900px;margin:0 auto;container-type:inline-size;background:#fff;
+       border:1px solid #cbd5e1;border-radius:14px;padding:20px}
+h1{font-size:26px;margin:0 0 4px}
+.sub{color:#475569;margin:0 0 16px;font-size:15px}
+.row{display:flex;flex-wrap:wrap;gap:14px}
+.card{flex:1 1 220px;border:1px solid #cbd5e1;border-radius:10px;padding:14px;background:#f8fafc}
+.card b{display:block;margin-bottom:6px}
+@container (max-width: 480px) {
+  h1{font-size:20px}
+  .sub{display:none}
+  .card{padding:10px}
+}
+</style>
+</head>
+<body>
+<div class="frame" id="frame">
+  <h1>ست بطاقات</h1>
+  <p class="sub">الشبكة تتغيّر مع عرض الحاوية، لا مع عرض الشاشة</p>
+  <div class="row">
+    <div class="card"><b>بطاقة ١</b>نص قصير</div>
+    <div class="card"><b>بطاقة ٢</b>نص قصير</div>
+    <div class="card"><b>بطاقة ٣</b>نص قصير</div>
+    <div class="card"><b>بطاقة ٤</b>نص قصير</div>
+    <div class="card"><b>بطاقة ٥</b>نص قصير</div>
+    <div class="card"><b>بطاقة ٦</b>نص قصير</div>
+  </div>
+</div>
+</body>
+</html>
