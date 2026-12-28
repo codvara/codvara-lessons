@@ -2,44 +2,44 @@
 
 **dns_test.py**
 ```python
-<span class="k">import
-<span class="k">print
-<span class="k">print
+import
+print
+print
 ```
 
 **dns_lookup.py**
 ```python
-<span class="k">import
-socket.<span class="f">gethostbyname
+import
+socket.gethostbyname
 ```
 
 **terminal**
 ```bash
-curl -s -o /dev/<span class="k">null
+curl -s -o /dev/null
 ```
 
 **terminal**
 ```bash
-curl -sI http:<span class="c">//codvara.blogspot.com/
+curl -sI http://codvara.blogspot.com/
 ```
 
 **terminal**
 ```bash
-curl -sI https:<span class="c">//example.com
+curl -sI https://example.com
 ```
 
 **terminal**
 ```bash
-curl -s -o /dev/<span class="k">null
+curl -s -o /dev/null
 ```
 
 **conn_test.py**
 ```python
-<span class="k">import
-s = socket.<span class="f">create_connection
+import
+s = socket.create_connection
 ```
 
 **terminal**
 ```bash
-curl -sI https:<span class="c">//example.com
+curl -sI https://example.com
 ```
