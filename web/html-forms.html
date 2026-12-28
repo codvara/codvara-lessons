@@ -1,0 +1,42 @@
+<!-- نماذج HTML: من ضغطة أرسل إلى عنوان URL — https://codvara.blogspot.com/2026/12/html-forms.html -->
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>نموذجان</title>
+<style>
+body{font-family:system-ui,sans-serif;margin:0;padding:32px;background:#f8fafc;
+     display:flex;justify-content:center}
+.card{width:460px;padding:28px 32px;background:#fff;border:1px solid #cbd5e1;border-radius:14px}
+h1{font-size:24px;margin:0 0 4px}
+h2{font-size:19px;margin:28px 0 0}
+label{display:block;margin-top:14px;font-weight:600;font-size:15px}
+input{width:100%;padding:10px;font-size:16px;margin-top:6px;box-sizing:border-box;
+      border:1px solid #94a3b8;border-radius:8px}
+button{margin-top:18px;font-size:17px;padding:10px 22px;width:100%}
+</style>
+</head>
+<body>
+<div class="card">
+  <h1>نموذجان</h1>
+ 
+  <h2>١. ابحث في المدونة</h2>
+  <form method="get" action="https://codvara.blogspot.com/search">
+    <label for="q">كلمة البحث</label>
+    <input id="q" name="q" type="text" required minlength="3" placeholder="مثال: Python">
+    <button type="submit">ابحث</button>
+  </form>
+ 
+  <h2>٢. سجّل في النشرة</h2>
+  <form id="signup">
+    <label for="email">البريد</label>
+    <input id="email" name="email" type="email" required>
+ 
+    <label for="age">العمر</label>
+    <input id="age" name="age" type="number" min="13" max="120">
+ 
+    <button type="submit">أرسل</button>
+  </form>
+</div>
+</body>
+</html>
