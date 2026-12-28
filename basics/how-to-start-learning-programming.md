@@ -2,55 +2,55 @@
 
 **hello.py**
 ```python
-<span class="k">import
-<span class="k">print
+import
+print
 ```
 
 **hello.py**
 ```python
-<span class="k">print
+print
 ```
 
 **hello.py**
 ```python
-name = <span class="f">input
-<span class="k">print
+name = input
+print
 ```
 
 **hello.py**
 ```python
-total = <span class="n">0
-<span class="k">for
+total = 0
+for
     total = total + n
-<span class="k">print
+print
 ```
 
 **hello.py**
 ```python
-<span class="k">for
-    <span class="k">print
+for
+    print
 ```
 
 **hello.py**
 ```python
-<span class="k">print
+print
 ```
 
 **hello.py**
 ```python
-<span class="k">print
+print
 ```
 
 **hello.py**
 ```python
-<span class="k">for
-    <span class="k">print
+for
+    print
 ```
 
 **hello.py**
 ```python
-<span class="k">def
-    <span class="k">print
+def
+    print
 
-<span class="f">greet
+greet
 ```
