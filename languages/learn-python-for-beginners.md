@@ -2,275 +2,275 @@
 
 **hello.py**
 ```python
-<span class="k">print
-<span class="k">print
+print
+print
 ```
 
 **error_demo.py**
 ```python
-<span class="k">print
-<span class="k">print
-<span class="k">print
+print
+print
+print
 ```
 
 **types.py**
 ```python
-name = <span class="s">"رائد"
-age = <span class="n">19
-height = <span class="n">1.75
-is_student = <span class="k">True
+name = "رائد"
+age = 19
+height = 1.75
+is_student = True
 
-<span class="k">print
-<span class="k">print
-<span class="k">print
+print
+print
+print
 ```
 
 **total.py**
 ```python
-price = <span class="n">49.5
-quantity = <span class="n">3
+price = 49.5
+quantity = 3
 total = price * quantity
 
-<span class="k">print
-<span class="k">print
-<span class="k">print
+print
+print
+print
 ```
 
 **text.py**
 ```python
-text = <span class="s">"  codvara  "
+text = "  codvara  "
 
-<span class="k">print
-<span class="k">print
-<span class="k">print
-<span class="k">print
-<span class="k">print
+print
+print
+print
+print
+print
 ```
 
 **grade.py**
 ```python
-score = <span class="n">72
+score = 72
 
-<span class="k">if
-    grade = <span class="s">"ممتاز"
-<span class="k">elif
-    grade = <span class="s">"جيد جدا"
-<span class="k">elif
-    grade = <span class="s">"جيد"
-<span class="k">else
-    grade = <span class="s">"راسب"
+if
+    grade = "ممتاز"
+elif
+    grade = "جيد جدا"
+elif
+    grade = "جيد"
+else
+    grade = "راسب"
 
-<span class="k">print
+print
 ```
 
 **condition.py**
 ```python
-age = <span class="n">19
-has_id = <span class="k">True
+age = 19
+has_id = True
 
-<span class="k">if
-    <span class="k">print
-<span class="k">else
-    <span class="k">print
+if
+    print
+else
+    print
 
-<span class="k">print
+print
 ```
 
 **loop.py**
 ```python
-<span class="k">for
-    <span class="k">print
+for
+    print
 ```
 
 **while.py**
 ```python
-total = <span class="n">0
-n = <span class="n">1
+total = 0
+n = 1
 
-<span class="k">while
+while
     total += n
-    n += <span class="n">1
+    n += 1
 
-<span class="k">print
+print
 ```
 
 **break.py**
 ```python
-<span class="k">for
-    <span class="k">if
-        <span class="k">break
-    <span class="k">if
-        <span class="k">continue
-    <span class="k">print
+for
+    if
+        break
+    if
+        continue
+    print
 ```
 
 **list.py**
 ```python
-langs = [<span class="s">"Python"
-langs.<span class="f">append
+langs = ["Python"
+langs.append
 
-<span class="k">print
-<span class="k">print
-<span class="k">print
+print
+print
+print
 
-<span class="k">for
-    <span class="k">print
+for
+    print
 ```
 
 **slice.py**
 ```python
-numbers = [<span class="n">5
+numbers = [5
 
-<span class="k">print
-<span class="k">print
-<span class="k">print
-<span class="k">print
+print
+print
+print
+print
 ```
 
 **dict.py**
 ```python
-ages = {<span class="s">"رائد"
-ages[<span class="s">"عمر"
+ages = {"رائد"
+ages["عمر"
 
-<span class="k">print
-<span class="k">print
+print
+print
 
-<span class="k">for
-    <span class="k">print
+for
+    print
 ```
 
 **function.py**
 ```python
-<span class="k">def
-    <span class="k">return
+def
+    return
 
-<span class="k">print
-<span class="k">print
+print
+print
 ```
 
 **average.py**
 ```python
-<span class="k">def
-    <span class="k">if
-        <span class="k">return
-    <span class="k">return
+def
+    if
+        return
+    return
 
-<span class="k">print
-<span class="k">print
+print
+print
 ```
 
 **error.py**
 ```python
-<span class="k">try
-    number = <span class="k">int
-    <span class="k">print
-<span class="k">except
-    <span class="k">print
+try
+    number = int
+    print
+except
+    print
 ```
 
 **index_error.py**
 ```python
-numbers = [<span class="n">1
+numbers = [1
 
-<span class="k">try
-    <span class="k">print
-<span class="k">except
-    <span class="k">print
-<span class="k">except
-    <span class="k">print
+try
+    print
+except
+    print
+except
+    print
 ```
 
 **project.py**
 ```python
-<span class="k">def
-    expenses.<span class="f">append
+def
+    expenses.append
 
 
-<span class="k">def
-    <span class="k">return
+def
+    return
 
 
-<span class="k">def
-    <span class="k">if
-        <span class="k">print
-        <span class="k">return
-    <span class="k">for
-        <span class="k">print
-    <span class="k">print
+def
+    if
+        print
+        return
+    for
+        print
+    print
 
 
 expenses = []
-<span class="f">add_expense
-<span class="f">add_expense
-<span class="f">add_expense
+add_expense
+add_expense
+add_expense
 
-<span class="f">report
+report
 ```
 
 **ex1.py**
 ```python
-price = <span class="n">49.5
-quantity = <span class="n">3
+price = 49.5
+quantity = 3
 subtotal = price * quantity
-total = subtotal * <span class="n">1.14
-<span class="k">print
+total = subtotal * 1.14
+print
 ```
 
 **ex2.py**
 ```python
-text = <span class="s">"  Python سهلة  "
-clean = text.<span class="f">strip
-<span class="k">print
-<span class="k">print
-<span class="k">print
+text = "  Python سهلة  "
+clean = text.strip
+print
+print
+print
 ```
 
 **ex3.py**
 ```python
-<span class="k">for
-    <span class="k">if
-        <span class="k">print
-    <span class="k">else
-        <span class="k">print
+for
+    if
+        print
+    else
+        print
 ```
 
 **ex4.py**
 ```python
-<span class="k">for
-    <span class="k">if
-        <span class="k">print
-    <span class="k">else
-        <span class="k">print
+for
+    if
+        print
+    else
+        print
 ```
 
 **ex5.py**
 ```python
-langs = [<span class="s">"Python"
-langs.<span class="f">append
+langs = ["Python"
+langs.append
 
-<span class="k">for
-    <span class="k">print
+for
+    print
 ```
 
 **ex6.py**
 ```python
-<span class="k">def
-    <span class="k">if
-        <span class="k">return
-    <span class="k">return
+def
+    if
+        return
+    return
 
-<span class="k">print
-<span class="k">print
+print
+print
 ```
 
 **ex7.py**
 ```python
-<span class="k">def
-    <span class="k">try
-        <span class="k">return
-    <span class="k">except
-        <span class="k">return
+def
+    try
+        return
+    except
+        return
 
-<span class="k">print
-<span class="k">print
+print
+print
 ```
