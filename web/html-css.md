@@ -3,10 +3,10 @@
 **index.html**
 ```html
 <!DOCTYPE html>
-<html lang=<span class="s">"ar"
+<html lang="ar"
 <head>
-    <meta charset=<span class="s">"UTF-8"
-    <meta name=<span class="s">"viewport"
+    <meta charset="UTF-8"
+    <meta name="viewport"
     <title>صفحتي الأولى</title>
 </head>
 <body>
@@ -18,34 +18,34 @@
 
 **link.html**
 ```html
-<link rel=<span class="s">"stylesheet"
+<link rel="stylesheet"
 ```
 
 **style.css**
 ```css
 body {
     font-family: system-ui, sans-serif;
-    line-height: <span class="n">1.8
-    color: <span class="c">#222;
-    background: <span class="c">#fafafa;
-    margin: <span class="n">0
+    line-height: 1.8
+    color: #222;
+    background: #fafafa;
+    margin: 0
 }
 
 h1 {
-    color: <span class="c">#0b2340;
+    color: #0b2340;
 }
 ```
 
 **selectors.css**
 ```css
 /* كل الفقرات */
-p { color: <span class="c">#444; }
+p { color: #444; }
 
-/* كل عنصر يحمل <span class="k">class
-.note { background: <span class="c">#fff8e1; padding: 12px; }
+/* كل عنصر يحمل class
+.note { background: #fff8e1; padding: 12px; }
 
-/* العنصر الذي يحمل id=<span class="s">"intro"
-<span class="c">#intro { font-size: 20px; }
+/* العنصر الذي يحمل id="intro"
+#intro { font-size: 20px; }
 ```
 
 **box.css**
@@ -54,9 +54,9 @@ p { color: <span class="c">#444; }
     box-sizing: border-box;
     width: 300px;
     padding: 20px;
-    border: 1px solid <span class="c">#ddd;
+    border: 1px solid #ddd;
     border-radius: 8px;
-    margin: 16px <span class="n">0
+    margin: 16px 0
 }
 ```
 
@@ -65,7 +65,7 @@ p { color: <span class="c">#444; }
 .card {
     width: 300px;
     padding: 20px;
-    border: 1px solid <span class="c">#ddd;
+    border: 1px solid #ddd;
 }
 ```
 
@@ -95,21 +95,21 @@ p { color: <span class="c">#444; }
 ```css
 body {
     font-size: 18px;
-    line-height: <span class="n">1.8
+    line-height: 1.8
 }
 ```
 
 **font.html**
 ```html
-<link rel=<span class="s">"preconnect"
-<link href=<span class="s">"https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap"
+<link rel="preconnect"
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap"
 ```
 
 **media.css**
 ```css
 .cards {
     display: grid;
-    grid-template-columns: <span class="f">repeat
+    grid-template-columns: repeat
     gap: 16px;
 }
 
@@ -123,49 +123,49 @@ body {
 **project.html**
 ```html
 <!DOCTYPE html>
-<html lang=<span class="s">"ar"
+<html lang="ar"
 <head>
-    <meta charset=<span class="s">"UTF-8"
-    <meta name=<span class="s">"viewport"
+    <meta charset="UTF-8"
+    <meta name="viewport"
     <title>صفحتي الشخصية</title>
-    <link rel=<span class="s">"stylesheet"
+    <link rel="stylesheet"
 </head>
 <body>
-    <header <span class="k">class
+    <header class
         <h1>رائد</h1>
         <nav>
-            <a href=<span class="s">"#about"
-            <a href=<span class="s">"#work"
-            <a href=<span class="s">"#contact"
+            <a href="#about"
+            <a href="#work"
+            <a href="#contact"
         </nav>
     </header>
 
-    <<span class="k">main
-        <section id=<span class="s">"about"
+    <main
+        <section id="about"
             <h2>مرحبا</h2>
             <p>أتعلم تطوير الويب وأكتب ما أتعلمه.</p>
         </section>
 
-        <section id=<span class="s">"work"
+        <section id="work"
             <h2>أعمالي</h2>
-            <div <span class="k">class
-                <article <span class="k">class
+            <div class
+                <article class
                     <h3>صفحة وصفة</h3>
                     <p>HTML وCSS فقط.</p>
                 </article>
-                <article <span class="k">class
+                <article class
                     <h3>قائمة مهام</h3>
                     <p>HTML وCSS وJavaScript.</p>
                 </article>
-                <article <span class="k">class
+                <article class
                     <h3>صفحة هبوط</h3>
                     <p>تخطيط بشبكة واستجابة.</p>
                 </article>
             </div>
         </section>
-    </<span class="k">main
+    </main
 
-    <footer id=<span class="s">"contact"
+    <footer id="contact"
         <p>تواصل: example@example.com</p>
     </footer>
 </body>
@@ -178,10 +178,10 @@ body {
 
 body {
     font-family: system-ui, sans-serif;
-    line-height: <span class="n">1.8
-    margin: <span class="n">0
-    color: <span class="c">#222;
-    background: <span class="c">#fafafa;
+    line-height: 1.8
+    margin: 0
+    color: #222;
+    background: #fafafa;
 }
 
 .site-header {
@@ -189,14 +189,14 @@ body {
     justify-content: space-between;
     align-items: center;
     padding: 16px 24px;
-    background: <span class="c">#0b2340;
-    color: <span class="c">#fff;
+    background: #0b2340;
+    color: #fff;
 }
 
-.site-header h1 { font-size: 22px; margin: <span class="n">0
-.site-header a { color: <span class="c">#fff; text-decoration: none; margin-inline-start: 16px; }
+.site-header h1 { font-size: 22px; margin: 0
+.site-header a { color: #fff; text-decoration: none; margin-inline-start: 16px; }
 
-<span class="k">main
+main
 
 .hero {
     display: flex;
@@ -204,18 +204,18 @@ body {
     align-items: center;
     gap: 8px;
     text-align: center;
-    padding: 40px <span class="n">0
+    padding: 40px 0
 }
 
 .cards {
     display: grid;
-    grid-template-columns: <span class="f">repeat
+    grid-template-columns: repeat
     gap: 16px;
 }
 
 .card {
-    background: <span class="c">#fff;
-    border: 1px solid <span class="c">#ddd;
+    background: #fff;
+    border: 1px solid #ddd;
     border-radius: 8px;
     padding: 16px;
 }
@@ -223,7 +223,7 @@ body {
 .site-footer {
     text-align: center;
     padding: 24px;
-    color: <span class="c">#666;
+    color: #666;
 }
 
 @media (max-width: 700px) {
@@ -234,14 +234,14 @@ body {
 
 **fix.css**
 ```css
-img { max-width: <span class="n">100
+img { max-width: 100
 ```
 
 **ans1.css**
 ```css
 body {
     font-family: system-ui, sans-serif;
-    line-height: <span class="n">1.8
+    line-height: 1.8
     padding: 24px;
 }
 ```
@@ -262,13 +262,13 @@ nav {
 ```css
 .cards {
     display: grid;
-    grid-template-columns: <span class="f">repeat
+    grid-template-columns: repeat
     gap: 16px;
 }
 
 .card {
-    background: <span class="c">#fff;
-    border: 1px solid <span class="c">#ddd;
+    background: #fff;
+    border: 1px solid #ddd;
     border-radius: 8px;
     padding: 16px;
 }
