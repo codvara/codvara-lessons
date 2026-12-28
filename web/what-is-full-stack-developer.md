@@ -2,88 +2,88 @@
 
 **app.py**
 ```python
-<span class="k">import
-<span class="k">from
+import
+from
 
-<span class="k">def
+def
 
-          db = sqlite3.<span class="f">connect
+          db = sqlite3.connect
 
-          db.<span class="f">execute
+          db.execute
 
-          db.<span class="f">execute
+          db.execute
 
-          db.<span class="f">executemany
+          db.executemany
 
-          [(<span class="s">"Sara"
- db.<span class="f">commit
- <span class="k">return
+          [("Sara"
+ db.commit
+ return
 
-DB = <span class="f">setup
+DB = setup
 
-PAGE = <span class="s">""
-<html lang=<span class="s">"ar"
-<body><h1>الدرجات</h1><ul id=<span class="s">"list"
+PAGE = ""
+<html lang="ar"
+<body><h1>الدرجات</h1><ul id="list"
 <script>
-<span class="f">fetch
+fetch
 
-          document.<span class="f">getElementById
+          document.getElementById
 
-          rows.<span class="f">map
+          rows.map
 });
-</script></body></html><span class="s">""
+</script></body></html>""
 
-<span class="k">class
+class
 
-          <span class="k">def
+          def
 
-          <span class="k">if
+          if
 
-          rows = DB.<span class="f">execute
+          rows = DB.execute
 
-          body = json.<span class="f">dumps
+          body = json.dumps
 
           ctype, code =
-          <span class="s">"application/json; charset=utf-8"
- <span class="k">else
+          "application/json; charset=utf-8"
+ else
 
           body, ctype, code = PAGE,
-          <span class="s">"text/html; charset=utf-8"
+          "text/html; charset=utf-8"
 
-          <span class="k">self
+          self
 
-          <span class="k">self
+          self
 
-          <span class="k">self
+          self
 
-          <span class="k">self
+          self
 
-<span class="f">HTTPServer
+HTTPServer
 ```
 
 **terminal**
 ```bash
-curl http:<span class="c">//127.0.0.1:8002/api/students
+curl http://127.0.0.1:8002/api/students
 ```
 
 **terminal**
 ```bash
-curl -s -i http:<span class="c">//127.0.0.1:8002/ | head -6
+curl -s -i http://127.0.0.1:8002/ | head -6
 ```
 
 **terminal**
 ```bash
-head -<span class="n">2
+head -2
 ```
 
 **server.py**
 ```python
-<span class="k">if
+if
 
-          n = DB.<span class="f">execute
+          n = DB.execute
 
-          body = json.<span class="f">dumps
+          body = json.dumps
 
           ctype, code =
-          <span class="s">"application/json; charset=utf-8"
+          "application/json; charset=utf-8"
 ```
