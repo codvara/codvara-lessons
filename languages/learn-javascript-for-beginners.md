@@ -2,170 +2,170 @@
 
 **hello.js**
 ```javascript
-console.<span class="f">log
-console.<span class="f">log
+console.log
+console.log
 ```
 
 **name.js**
 ```javascript
-<span class="k">const
-<span class="k">let
+const
+let
 
-console.<span class="f">log
-console.<span class="f">log
-console.<span class="f">log
+console.log
+console.log
+console.log
 ```
 
 **price.js**
 ```javascript
-<span class="k">const
-<span class="k">const
-<span class="k">const
+const
+const
+const
 
-console.<span class="f">log
-console.<span class="f">log
-console.<span class="f">log
-console.<span class="f">log
+console.log
+console.log
+console.log
+console.log
 ```
 
 **text.js**
 ```javascript
-<span class="k">const
+const
 
-console.<span class="f">log
-console.<span class="f">log
-console.<span class="f">log
-console.<span class="f">log
-console.<span class="f">log
+console.log
+console.log
+console.log
+console.log
+console.log
 ```
 
 **grade.js**
 ```javascript
-<span class="k">const
-<span class="k">let
+const
+let
 
-<span class="k">if
-  grade = <span class="s">"ممتاز"
-} <span class="k">else
-  grade = <span class="s">"جيد جدا"
-} <span class="k">else
-  grade = <span class="s">"جيد"
-} <span class="k">else
-  grade = <span class="s">"راسب"
+if
+  grade = "ممتاز"
+} else
+  grade = "جيد جدا"
+} else
+  grade = "جيد"
+} else
+  grade = "راسب"
 }
 
-console.<span class="f">log
-console.<span class="f">log
+console.log
+console.log
 ```
 
 **types.js**
 ```javascript
-console.<span class="f">log
-console.<span class="f">log
-console.<span class="f">log
-console.<span class="f">log
-console.<span class="f">log
-console.<span class="f">log
+console.log
+console.log
+console.log
+console.log
+console.log
+console.log
 ```
 
 **langs.js**
 ```javascript
-<span class="k">const
-langs.<span class="f">push
+const
+langs.push
 
-console.<span class="f">log
-console.<span class="f">log
-console.<span class="f">log
+console.log
+console.log
+console.log
 
-<span class="k">for
-  console.<span class="f">log
+for
+  console.log
 }
 ```
 
 **numbers.js**
 ```javascript
-<span class="k">const
+const
 
-console.<span class="f">log
-console.<span class="f">log
-console.<span class="f">log
+console.log
+console.log
+console.log
 ```
 
 **book.js**
 ```javascript
-<span class="k">const
+const
 
-console.<span class="f">log
-console.<span class="f">log
+console.log
+console.log
 
-book.pages = <span class="n">350
-console.<span class="f">log
-console.<span class="f">log
+book.pages = 350
+console.log
+console.log
 ```
 
 **tasks.js**
 ```javascript
-<span class="k">const
-  { title: <span class="s">"مراجعة الدرس"
-  { title: <span class="s">"كتابة التمرين"
+const
+  { title: "مراجعة الدرس"
+  { title: "كتابة التمرين"
 ];
 
-<span class="k">const
-console.<span class="f">log
-console.<span class="f">log
-console.<span class="f">log
+const
+console.log
+console.log
+console.log
 ```
 
 **area.js**
 ```javascript
-<span class="k">function
-  <span class="k">return
+function
+  return
 }
 
-console.<span class="f">log
-console.<span class="f">log
+console.log
+console.log
 
-<span class="k">const
-console.<span class="f">log
+const
+console.log
 ```
 
 **loop.js**
 ```javascript
-<span class="k">for
-  console.<span class="f">log
+for
+  console.log
 }
 ```
 
 **errors.js**
 ```javascript
-<span class="k">try
-  <span class="k">const
-  console.<span class="f">log
+try
+  const
+  console.log
 } catch (error) {
-  console.<span class="f">log
-  console.<span class="f">log
+  console.log
+  console.log
 }
 ```
 
 **page.html**
 ```html
 <!DOCTYPE html>
-<html lang=<span class="s">"ar"
+<html lang="ar"
 <head>
-  <meta charset=<span class="s">"UTF-8"
+  <meta charset="UTF-8"
   <title>أول تفاعل</title>
 </head>
 <body>
-  <h1 id=<span class="s">"title"
-  <button id=<span class="s">"btn"
+  <h1 id="title"
+  <button id="btn"
 
   <script>
-    <span class="k">const
-    <span class="k">const
-    <span class="k">let
+    const
+    const
+    let
 
-    btn.<span class="f">addEventListener
-      count = count + <span class="n">1
+    btn.addEventListener
+      count = count + 1
       title.textContent = `ضغطت ${count} مرة`;
     });
   </script>
@@ -175,63 +175,63 @@ console.<span class="f">log
 
 **index.html**
 ```html
-<script src=<span class="s">"app.js"
+<script src="app.js"
 ```
 
 **form.js**
 ```javascript
-<span class="k">const
+const
 
-form.<span class="f">addEventListener
-  event.<span class="f">preventDefault
-  console.<span class="f">log
+form.addEventListener
+  event.preventDefault
+  console.log
 });
 ```
 
 **todo.html**
 ```html
 <!DOCTYPE html>
-<html lang=<span class="s">"ar"
+<html lang="ar"
 <head>
-  <meta charset=<span class="s">"UTF-8"
+  <meta charset="UTF-8"
   <title>قائمة المهام</title>
   <style>
     body { font-family: system-ui; max-width: 480px; margin: 40px auto; }
-    li { margin: 8px <span class="n">0
-    .done { text-decoration: line-through; color: <span class="c">#888; }
+    li { margin: 8px 0
+    .done { text-decoration: line-through; color: #888; }
   </style>
 </head>
 <body>
   <h1>مهامي</h1>
-  <input id=<span class="s">"input"
-  <button id=<span class="s">"add"
-  <ul id=<span class="s">"list"
+  <input id="input"
+  <button id="add"
+  <ul id="list"
 
   <script>
-    <span class="k">const
-    <span class="k">const
-    <span class="k">const
+    const
+    const
+    const
 
-    <span class="k">function
-      <span class="k">if
+    function
+      if
 
-      <span class="k">const
-      <span class="k">const
+      const
+      const
       span.textContent = text;
 
-      <span class="k">const
-      del.textContent = <span class="s">"حذف"
-      del.<span class="f">addEventListener
+      const
+      del.textContent = "حذف"
+      del.addEventListener
 
-      span.<span class="f">addEventListener
+      span.addEventListener
 
-      li.<span class="f">append
-      list.<span class="f">append
+      li.append
+      list.append
     }
 
-    addBtn.<span class="f">addEventListener
-      <span class="f">addTask
-      input.value = <span class="s">""
+    addBtn.addEventListener
+      addTask
+      input.value = ""
     });
   </script>
 </body>
@@ -240,34 +240,34 @@ form.<span class="f">addEventListener
 
 **fetch.js**
 ```javascript
-<span class="k">async
-  <span class="k">const
-  <span class="k">const
-  console.<span class="f">log
+async
+  const
+  const
+  console.log
 }
 ```
 
 **ex1.js**
 ```javascript
-<span class="k">for
-  <span class="k">if
-    console.<span class="f">log
-  } <span class="k">else
-    console.<span class="f">log
+for
+  if
+    console.log
+  } else
+    console.log
   }
 }
 ```
 
 **ex2.js**
 ```javascript
-<span class="k">const
-<span class="k">const
-console.<span class="f">log
-console.<span class="f">log
+const
+const
+console.log
+console.log
 ```
 
 **ex3.js**
 ```javascript
-<span class="k">const
-console.<span class="f">log
+const
+console.log
 ```
