@@ -19,30 +19,30 @@ sqlite3 practice.db
 ```sql
 CREATE TABLE students (
     id INTEGER PRIMARY KEY,
-    name TEXT <span class="k">NOT
+    name TEXT NOT
     score INTEGER
 );
 
-<span class="k">INSERT
-    (<span class="s">'رائد'
-    (<span class="s">'سارة'
-    (<span class="s">'عمر'
-    (<span class="s">'ليلى'
+INSERT
+    ('رائد'
+    ('سارة'
+    ('عمر'
+    ('ليلى'
 ```
 
 **select_all.sql**
 ```sql
-<span class="k">SELECT
+SELECT
 ```
 
 **filter_score.sql**
 ```sql
-<span class="k">SELECT
+SELECT
 ```
 
 **order_score.sql**
 ```sql
-<span class="k">SELECT
+SELECT
 ```
 
 **aggregates.sql**
@@ -53,18 +53,18 @@ FROM students;
 
 **update_score.sql**
 ```sql
-<span class="k">UPDATE
+UPDATE
 ```
 
 **check_update.sql**
 ```sql
-<span class="k">SELECT
-<span class="k">UPDATE
+SELECT
+UPDATE
 ```
 
 **delete_student.sql**
 ```sql
-<span class="k">DELETE
+DELETE
 ```
 
 **courses.sql**
@@ -75,116 +75,116 @@ CREATE TABLE courses (
     student_id INTEGER
 );
 
-<span class="k">INSERT
-    (<span class="s">'بايثون'
-    (<span class="s">'جافاسكربت'
-    (<span class="s">'بايثون'
+INSERT
+    ('بايثون'
+    ('جافاسكربت'
+    ('بايثون'
 ```
 
 **join_students.sql**
 ```sql
-<span class="k">SELECT
-<span class="k">FROM
-<span class="k">JOIN
+SELECT
+FROM
+JOIN
 ```
 
 **join_types.sql**
 ```sql
-<span class="k">SELECT
-<span class="k">FROM
-LEFT <span class="k">JOIN
+SELECT
+FROM
+LEFT JOIN
 ```
 
 **count_course.sql**
 ```sql
-<span class="k">SELECT
-<span class="k">FROM
-<span class="k">GROUP
+SELECT
+FROM
+GROUP
 ```
 
 **joins.sql**
 ```sql
-<span class="k">SELECT
-<span class="k">FROM
-LEFT <span class="k">JOIN
-<span class="k">WHERE
+SELECT
+FROM
+LEFT JOIN
+WHERE
 ```
 
 **report_long.sql**
 ```sql
-<span class="k">SELECT
-<span class="k">FROM
-<span class="k">JOIN
-<span class="k">WHERE
-<span class="k">GROUP
-<span class="k">HAVING
-<span class="k">ORDER
-<span class="k">LIMIT
+SELECT
+FROM
+JOIN
+WHERE
+GROUP
+HAVING
+ORDER
+LIMIT
 ```
 
 **null_test.sql**
 ```sql
-<span class="k">SELECT
-<span class="k">SELECT
+SELECT
+SELECT
 ```
 
 **report.sql**
 ```sql
-<span class="k">SELECT
+SELECT
     name,
     score,
-    CASE WHEN score >= <span class="n">60
-<span class="k">FROM
-<span class="k">ORDER
+    CASE WHEN score >= 60
+FROM
+ORDER
 ```
 
 **report_case.sql**
 ```sql
-<span class="k">SELECT
-    <span class="f">COUNT
-    <span class="f">SUM
-    <span class="f">ROUND
-<span class="k">FROM
+SELECT
+    COUNT
+    SUM
+    ROUND
+FROM
 ```
 
 **ans1.sql**
 ```sql
-<span class="k">SELECT
-<span class="k">WHERE
-<span class="k">ORDER
+SELECT
+WHERE
+ORDER
 ```
 
 **ans2.sql**
 ```sql
-<span class="k">SELECT
-<span class="k">FROM
-<span class="k">GROUP
+SELECT
+FROM
+GROUP
 ```
 
 **ans3.sql**
 ```sql
-<span class="k">SELECT
-<span class="k">FROM
-<span class="k">GROUP
-<span class="k">ORDER
+SELECT
+FROM
+GROUP
+ORDER
 ```
 
 **explain.sql**
 ```sql
-EXPLAIN QUERY PLAN <span class="k">SELECT
+EXPLAIN QUERY PLAN SELECT
 ```
 
 **index.sql**
 ```sql
-CREATE INDEX idx_score <span class="k">ON
-EXPLAIN QUERY PLAN <span class="k">SELECT
+CREATE INDEX idx_score ON
+EXPLAIN QUERY PLAN SELECT
 ```
 
 **export.sh**
 ```bash
 .mode csv
 .output students.csv
-<span class="k">SELECT
+SELECT
 .output stdout
 ```
 
@@ -195,10 +195,10 @@ EXPLAIN QUERY PLAN <span class="k">SELECT
 
 **report.py**
 ```python
-<span class="k">import
+import
 
-conn = sqlite3.<span class="f">connect
-rows = conn.<span class="f">execute
-<span class="k">print
-conn.<span class="f">close
+conn = sqlite3.connect
+rows = conn.execute
+print
+conn.close
 ```
