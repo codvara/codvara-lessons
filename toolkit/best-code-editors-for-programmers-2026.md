@@ -14,15 +14,15 @@ code --version
 ```text
 {
 
-          <span class="s">"files.autoSave"
+          "files.autoSave"
 
-          <span class="s">"editor.tabSize"
+          "editor.tabSize"
 
-          <span class="s">"editor.insertSpaces"
+          "editor.insertSpaces"
 
-          <span class="s">"editor.formatOnSave"
+          "editor.formatOnSave"
 
-          <span class="s">"editor.renderWhitespace"
+          "editor.renderWhitespace"
 }
 ```
 
@@ -40,28 +40,28 @@ sudo ln -s /usr/share/code/bin/code /usr/local/bin/code
 ```text
 {
 
-          <span class="s">"files.watcherExclude"
+          "files.watcherExclude"
 
-          <span class="s">"**/node_modules/**"
+          "**/node_modules/**"
 
-          <span class="s">"**/dist/**"
+          "**/dist/**"
 
-          <span class="s">"**/.git/objects/**"
+          "**/.git/objects/**"
  },
- <span class="s">"search.exclude"
+ "search.exclude"
 
-          <span class="s">"**/node_modules"
+          "**/node_modules"
 
-          <span class="s">"**/dist"
+          "**/dist"
  }
 }
 ```
 
 **code**
 ```text
-name = <span class="s">"Codvara"
-<span class="k">print
-<span class="k">print
+name = "Codvara"
+print
+print
 ```
 
 **code**
@@ -72,16 +72,16 @@ python3 hello.py
 **code**
 ```text
 مرحبا من Codvara
-<span class="n">5
+5
 ```
 
 **code**
 ```text
 <!DOCTYPE html>
-<html lang=<span class="s">"ar"
+<html lang="ar"
 <head>
 
-          <meta charset=<span class="s">"UTF-8"
+          <meta charset="UTF-8"
  <title>تمرين</title>
 </head>
 <body>
@@ -108,9 +108,9 @@ practice/
 [
  {
 
-          <span class="s">"key"
+          "key"
 
-          <span class="s">"command"
+          "command"
  }
 ]
 ```
