@@ -12,12 +12,12 @@ gcc --version
 
 **hello.c**
 ```c
-<span class="c">#include <stdio.h>
+#include <stdio.h>
 
-<span class="k">int
-    <span class="k">printf
-    <span class="k">printf
-    <span class="k">return
+int
+    printf
+    printf
+    return
 }
 ```
 
@@ -29,263 +29,263 @@ gcc -Wall -o hello hello.c
 
 **vars.c**
 ```c
-<span class="c">#include <stdio.h>
+#include <stdio.h>
 
-<span class="k">int
-    <span class="k">int
-    <span class="k">float
-    <span class="k">char
+int
+    int
+    float
+    char
 
-    <span class="k">printf
-    <span class="k">printf
-    <span class="k">printf
-    <span class="k">printf
+    printf
+    printf
+    printf
+    printf
 
-    <span class="k">return
+    return
 }
 ```
 
 **scanf.c**
 ```c
-<span class="c">#include <stdio.h>
+#include <stdio.h>
 
-<span class="k">int
-    <span class="k">int
-    <span class="k">printf
+int
+    int
+    printf
 
-    <span class="k">if
-        <span class="k">printf
-    } <span class="k">else
-        <span class="k">printf
+    if
+        printf
+    } else
+        printf
     }
 
-    <span class="k">return
+    return
 }
 ```
 
 **consts.c**
 ```c
-<span class="c">#include <stdio.h>
+#include <stdio.h>
 
-<span class="c">#define MAX_SCORE 100
-<span class="k">const
+#define MAX_SCORE 100
+const
 
-<span class="k">int
-    <span class="k">int
+int
+    int
 
-    <span class="k">printf
-    <span class="k">printf
-    <span class="k">printf
+    printf
+    printf
+    printf
 
-    <span class="k">return
+    return
 }
 ```
 
 **conditions.c**
 ```c
-<span class="c">#include <stdio.h>
+#include <stdio.h>
 
-<span class="k">int
-    <span class="k">int
+int
+    int
 
-    <span class="k">if
-        <span class="k">printf
-    } <span class="k">else
-        <span class="k">printf
-    } <span class="k">else
-        <span class="k">printf
-    } <span class="k">else
-        <span class="k">printf
+    if
+        printf
+    } else
+        printf
+    } else
+        printf
+    } else
+        printf
     }
 
-    <span class="k">return
+    return
 }
 ```
 
 **loops.c**
 ```c
-<span class="c">#include <stdio.h>
+#include <stdio.h>
 
-<span class="k">int
-    <span class="k">for
-        <span class="k">printf
+int
+    for
+        printf
     }
-    <span class="k">return
+    return
 }
 ```
 
 **arrays.c**
 ```c
-<span class="c">#include <stdio.h>
+#include <stdio.h>
 
-<span class="k">int
-    <span class="k">int
-    <span class="k">int
+int
+    int
+    int
 
-    <span class="k">for
+    for
         sum += numbers[i];
     }
 
-    <span class="k">printf
-    <span class="k">printf
+    printf
+    printf
 
-    <span class="k">return
+    return
 }
 ```
 
 **strings.c**
 ```c
-<span class="c">#include <stdio.h>
-<span class="c">#include <string.h>
+#include <stdio.h>
+#include <string.h>
 
-<span class="k">int
-    <span class="k">char
+int
+    char
 
-    <span class="k">printf
-    <span class="k">printf
-    <span class="k">printf
+    printf
+    printf
+    printf
 
-    <span class="k">return
+    return
 }
 ```
 
 **functions.c**
 ```c
-<span class="c">#include <stdio.h>
+#include <stdio.h>
 
-<span class="k">int
-    <span class="k">return
+int
+    return
 }
 
-<span class="k">int
-    <span class="k">printf
-    <span class="k">printf
-    <span class="k">return
+int
+    printf
+    printf
+    return
 }
 ```
 
 **swap_by_value.c**
 ```c
-<span class="c">#include <stdio.h>
+#include <stdio.h>
 
-<span class="k">void
-    n = n + <span class="n">1
+void
+    n = n + 1
 }
 
-<span class="k">void
-    *n = *n + <span class="n">1
+void
+    *n = *n + 1
 }
 
-<span class="k">int
-    <span class="k">int
+int
+    int
 
-    <span class="f">addOne
-    <span class="k">printf
+    addOne
+    printf
 
-    <span class="f">addOnePointer
-    <span class="k">printf
+    addOnePointer
+    printf
 
-    <span class="k">return
+    return
 }
 ```
 
 **pointers.c**
 ```c
-<span class="c">#include <stdio.h>
+#include <stdio.h>
 
-<span class="k">int
-    <span class="k">int
-    <span class="k">int
+int
+    int
+    int
 
-    <span class="k">printf
-    <span class="k">printf
-    <span class="k">printf
+    printf
+    printf
+    printf
 
-    *pointer = <span class="n">100
-    <span class="k">printf
+    *pointer = 100
+    printf
 
-    <span class="k">return
+    return
 }
 ```
 
 **project.c**
 ```c
-<span class="c">#include <stdio.h>
+#include <stdio.h>
 
-<span class="k">float
-    <span class="k">int
-    <span class="k">for
+float
+    int
+    for
         sum += scores[i];
     }
-    <span class="k">return
+    return
 }
 
-<span class="k">int
-    <span class="k">int
-    <span class="k">int
+int
+    int
+    int
 
-    <span class="k">for
-        <span class="k">printf
+    for
+        printf
     }
 
-    <span class="k">printf
-    <span class="k">return
+    printf
+    return
 }
 ```
 
 **crash.c**
 ```c
-<span class="k">int
-<span class="k">printf
+int
+printf
 ```
 
 **ans1.c**
 ```c
-<span class="c">#include <stdio.h>
+#include <stdio.h>
 
-<span class="k">int
-    <span class="k">for
-        <span class="k">if
-            <span class="k">printf
-        } <span class="k">else
-            <span class="k">printf
+int
+    for
+        if
+            printf
+        } else
+            printf
         }
     }
-    <span class="k">return
+    return
 }
 ```
 
 **ans2.c**
 ```c
-<span class="c">#include <stdio.h>
+#include <stdio.h>
 
-<span class="k">int
-    <span class="k">int
-    <span class="k">int
-    <span class="k">int
+int
+    int
+    int
+    int
 
-    <span class="k">for
-        <span class="k">if
+    for
+        if
             biggest = values[i];
         }
     }
 
-    <span class="k">printf
-    <span class="k">return
+    printf
+    return
 }
 ```
 
 **ans3.c**
 ```c
-<span class="c">#include <stdio.h>
+#include <stdio.h>
 
-<span class="k">int
-    <span class="k">return
+int
+    return
 }
 
-<span class="k">int
-    <span class="k">printf
-    <span class="k">printf
-    <span class="k">return
+int
+    printf
+    printf
+    return
 }
 ```
