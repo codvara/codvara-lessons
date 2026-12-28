@@ -2,108 +2,108 @@
 
 **make_db.py**
 ```python
-<span class="k">import
+import
 
-db = sqlite3.<span class="f">connect
-cur = db.<span class="f">cursor
-cur.<span class="f">execute
+db = sqlite3.connect
+cur = db.cursor
+cur.execute
     id INTEGER PRIMARY KEY,
-    name TEXT <span class="k">NOT
+    name TEXT NOT
     grade INTEGER
-)<span class="s">""
-rows = [(<span class="s">"Sara"
-cur.<span class="f">executemany
-db.<span class="f">commit
-<span class="k">print
+)""
+rows = [("Sara"
+cur.executemany
+db.commit
+print
 ```
 
 **terminal**
 ```bash
-sqlite3 school.db <span class="s">".schema students"
+sqlite3 school.db ".schema students"
 ```
 
 **read_db.py**
 ```python
-<span class="k">import
+import
 
-db = sqlite3.<span class="f">connect
-cur = db.<span class="f">cursor
-<span class="k">for
-    <span class="k">print
+db = sqlite3.connect
+cur = db.cursor
+for
+    print
 ```
 
 **terminal**
 ```bash
-sqlite3 school.db <span class="s">"SELECT name, grade FROM students ORDER BY grade DESC;"
+sqlite3 school.db "SELECT name, grade FROM students ORDER BY grade DESC;"
 ```
 
 **top.py**
 ```python
-<span class="k">import
+import
 
-db = sqlite3.<span class="f">connect
-cur = db.<span class="f">cursor
-cur.<span class="f">execute
-<span class="k">print
+db = sqlite3.connect
+cur = db.cursor
+cur.execute
+print
 ```
 
 **fix_grade.py**
 ```python
-<span class="k">import
-db = sqlite3.<span class="f">connect
-cur = db.<span class="f">cursor
-cur.<span class="f">execute
-db.<span class="f">commit
-<span class="k">print
-<span class="k">print
+import
+db = sqlite3.connect
+cur = db.cursor
+cur.execute
+db.commit
+print
+print
 ```
 
 **avg.py**
 ```python
-<span class="k">import
-db = sqlite3.<span class="f">connect
-cur = db.<span class="f">cursor
-cur.<span class="f">execute
-<span class="k">print
+import
+db = sqlite3.connect
+cur = db.cursor
+cur.execute
+print
 ```
 
 **dup_id.py**
 ```python
-<span class="k">import
+import
 
-db = sqlite3.<span class="f">connect
-cur = db.<span class="f">cursor
-cur.<span class="f">execute
+db = sqlite3.connect
+cur = db.cursor
+cur.execute
 ```
 
 **bad_table.py**
 ```python
-<span class="k">import
+import
 
-db = sqlite3.<span class="f">connect
-cur = db.<span class="f">cursor
-cur.<span class="f">execute
+db = sqlite3.connect
+cur = db.cursor
+cur.execute
 ```
 
 **bad_column.py**
 ```python
-<span class="k">import
+import
 
-db = sqlite3.<span class="f">connect
-cur = db.<span class="f">cursor
-cur.<span class="f">execute
+db = sqlite3.connect
+cur = db.cursor
+cur.execute
 ```
 
 **books.py**
 ```python
-<span class="k">import
+import
 
-db = sqlite3.<span class="f">connect
-cur = db.<span class="f">cursor
-cur.<span class="f">execute
-cur.<span class="f">executemany
-                [(<span class="s">"Book A"
-db.<span class="f">commit
-cur.<span class="f">execute
-<span class="k">print
+db = sqlite3.connect
+cur = db.cursor
+cur.execute
+cur.executemany
+                [("Book A"
+db.commit
+cur.execute
+print
 ```
